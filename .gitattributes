@@ -1,0 +1,5 @@
+# Keep launchers runnable on every OS regardless of where they were checked out.
+*.sh       text eol=lf
+*.command  text eol=lf
+*.py       text eol=lf
+*.bat      text eol=crlf
